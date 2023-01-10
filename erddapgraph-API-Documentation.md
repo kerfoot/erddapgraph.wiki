@@ -13,7 +13,7 @@ The properties of this class are stored in the [tabledap-config.yml](https://git
 
 ### Properties
 
-The following a list of instance properties.  Properties containing [graphics command options](https://gliders.ioos.us/erddap/tabledap/documentation.html#GraphicsCommands) are built from the [tabledap-config.yml](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml) configuration file.  Italicized properties can be used to change the instance property
+The following a list of instance properties.  Properties containing [graphics command options](https://gliders.ioos.us/erddap/tabledap/documentation.html#GraphicsCommands) are built from the [tabledap-config.yml](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml) configuration file.  Italicized properties are assignable and can be used to change the value of property.
 
 #### color_bars
 
@@ -122,6 +122,8 @@ List of available zoom levels.
 #### remove_constraint(variable_operation)
 
 #### reset_plot_parameters()
+
+#### search_datasets(target_string)
 
 #### set_background_color(color)
 
