@@ -71,6 +71,10 @@ List of currently available image types.
 
 Name of the system command to open downloaded images.
 
+#### *image_path*
+
+Destination directory for downloaded images.
+
 #### image_url
 
 The most recently constructed image URL resulting from calling [build_image_request()](#build_image_request)
@@ -155,7 +159,7 @@ List of available zoom levels.
 
 #### clear_constraints()
 
-#### download_image(path, clobber=bool, show=bool)
+#### download_image(image_name, clobber=bool, show=bool)
 
 #### remove_constraint(variable_operation)
 
