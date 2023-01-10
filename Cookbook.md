@@ -20,23 +20,26 @@ The [TabledapPlotter]() class represents a connection to an ERDDAP data server. 
     > plotter
     <TabledapPlotter(server=https://gliders.ioos.us/erddap, image_type=png, num_datasets=1370)>
     
-The instance connects to the specified ERDDAP server and fetches all data sets on the server.  The default image response type is __png__ and can be changed using the [plotter.image_type](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation/_edit#image_type) property. Available image types are found in [plotter.image_types]().
+The instance connects to the specified ERDDAP server and fetches all data sets on the server.  The default image response type is __png__ and can be changed using the plotter.[image_type](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#image_type) property. Available image types are listed in the plotter.[image_types](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation/#image_types) property.
 
-You can establish a connection to a new server by specifying either a valid ERDDAP server url (beginning with 'http') __or__ the name of any servers contained in the [erddapy server shortcuts](https://ioos.github.io/erddapy/erddapy.html). The list of available servers can be accessed using:
+You can establish a connection to a new server by specifying either a valid ERDDAP server url __or__ the name of any servers contained in the [erddapy server shortcuts](https://ioos.github.io/erddapy/erddapy.html). The list of available servers can be accessed using:
 
     > from erddapy import servers
     > from pprint import pprint as pp
     > pp(servers)
 
-If the url does not begin with 'http', then it is assumed that it is a shortcut server name contained in the erddapy 
+If the url does not begin with 'http', then it is assumed that it is a shortcut server name contained in the [erddapy servers module](https://ioos.github.io/erddapy/erddapy.html).
 
 Once created, you must specify a valid __datasetID__ contained on the server:
 
     > plotter.dataset_id = 'ru29-20221116T1326'
 
-The [info](https://gliders.ioos.us/erddap/info/ru29-20221116T1326/index.htmlTable) url is fetched and the list of available variables in the data set is stored in the [dataset_variables](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation/_edit#dataset_variables) property.  Subsequent image requests must specify variables that are contained in this list.
+The [info](https://gliders.ioos.us/erddap/info/ru29-20221116T1326/index.htmlTable) url is fetched and the list of available variables in the data set is stored in the plotter.[dataset_variables](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation/_edit#dataset_variables) property.  Subsequent image requests must use variables that are contained in this list.
 
-    
+Now that we have an instance of the class connected to an existing ERDDAP server and have specified the __datasetID__, we can begin to configure image request urls.  Creating an image request consists of 2 parts:
+
+1. Specify the variables to plot
+2. Set any constraints on the selected data to be plotted
 
 ## Time Series
 
