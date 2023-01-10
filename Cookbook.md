@@ -36,15 +36,18 @@ Once created, you must specify a valid __datasetID__ contained on the server:
 
 The [info](https://gliders.ioos.us/erddap/info/ru29-20221116T1326/index.htmlTable) url is fetched and the list of available variables in the data set is stored in the plotter.[dataset_variables](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation/_edit#dataset_variables) property.  Subsequent image requests must use variables that are contained in this list.
 
-Now that we have an instance of the class connected to an existing ERDDAP server and have specified the __datasetID__, we can begin to configure image request urls.  Creating an image request consists of 2 parts:
+Now that we have an instance of the class connected to an existing ERDDAP server and have specified the __datasetID__, we can begin to configure image request urls.  We still need to do the following to create an image request, send it to the ERDDAP server and download the resulting image
 
-1. Specify the variables to plot
+1. Configure the graphing parameters for the plot type we want
 2. Set any constraints on the selected data to be plotted
+3. Specify the variables to plot
+4. Build the image request
+5. Send the request to the ERDDAP server and download the resulting image
 
+The following abbreviated examples use this pattern to create and download an image from the ERDDAP server.  More detailed and commented versions of these examples are available in the [examples directory](https://github.com/kerfoot/erddapgraph/tree/main/examples).
+ 
 ## Time Series
 
 ## Profiles
-
-## Download Image
 
 ## Show Image
