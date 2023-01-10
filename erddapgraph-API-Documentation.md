@@ -25,7 +25,7 @@ List of available colors for background color and marker color.
 
 #### constraints
 
-Dictionary of constraints added via the [add_constraint()] method.
+Dictionary of constraints added via the [add_constraint()](#add_constraint) method.
 
 #### constraints_query
 
