@@ -55,7 +55,7 @@ Pandas data frame containing all of the data sets currently hosted on the specif
 
 #### e
 
-Valid [erddapy.ERDDAP] server connection object. 
+Valid [erddapy.ERDDAP](https://ioos.github.io/erddapy/erddapy.html) server connection object. 
 
 #### *image_app*
 
