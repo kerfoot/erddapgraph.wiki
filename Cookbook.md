@@ -20,7 +20,7 @@ The [TabledapPlotter]() class represents a connection to an ERDDAP data server. 
     > plotter
     <TabledapPlotter(server=https://gliders.ioos.us/erddap, image_type=png, num_datasets=1370)>
     
-The instance connects to the specified ERDDAP server and fetches all data sets on the server.  The default image_type (response) is __png__ and can be changed using the [plotter.image_type](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation/_edit#image_type) property. Available image types are found in [plotter.image_types]().
+The instance connects to the specified ERDDAP server and fetches all data sets on the server.  The default image response type is __png__ and can be changed using the [plotter.image_type](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation/_edit#image_type) property. Available image types are found in [plotter.image_types]().
 
 You can establish a connection to a new server by specifying either a valid ERDDAP server url (beginning with 'http') __or__ the name of any servers contained in the [erddapy server shortcuts](https://ioos.github.io/erddapy/erddapy.html). The list of available servers can be accessed using:
 
