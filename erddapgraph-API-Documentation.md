@@ -15,9 +15,17 @@ The properties of this class are stored in the [tabledap-config.yml](https://git
 
 The following a list of instance properties.  Properties containing [graphics command options](https://gliders.ioos.us/erddap/tabledap/documentation.html#GraphicsCommands) are built from the [tabledap-config.yml](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml) configuration file.  Italicized properties are assignable and can be used to change the value of property.
 
+#### background_color
+
+Graphics command specifying the current image background color.
+
 #### color_bars
 
 List of available color bars.
+
+#### color_bar
+
+Graphics command specifying the current color bar settings.
 
 #### colors
 
@@ -29,17 +37,11 @@ Dictionary of constraints added via the [add_constraint()](#add_constraint) meth
 
 #### constraints_query
 
+Formatted query based on the currently set constraints.
+
 #### continuous_options
 
 List of strings specifying whether the color bar is continuous or broken into discrete levels.
-
-#### *image_type*
-
-The current response image type.  Available image types are listed in the [image_types]() property. A new response type can be specified by updating this property.
-
-#### image_types
-
-List of currently available image types.
 
 #### *dataset_id*
 
@@ -51,11 +53,19 @@ List of variables contained in the data set identified by [dataset_id](#dataset_
 
 #### datasets
 
-Pandas data frame containing all of the data sets currently hosted on the specified ERDDAP server.
+Pandas data frame containing all of the data sets (datasetID=allDatasets) currently hosted on the specified ERDDAP server.
 
 #### e
 
 Valid [erddapy.ERDDAP](https://ioos.github.io/erddapy/erddapy.html) server connection object. 
+
+#### *image_type*
+
+The current response image type.  Available image types are listed in the [image_types]() property. A new response type can be specified by updating this property.
+
+#### image_types
+
+List of currently available image types.
 
 #### *image_app*
 
@@ -73,13 +83,29 @@ The most recently sent [image_url](#image_url)
 
 List of available legend position.
 
+#### legend
+
+Graphics command specifying the legend position setting.
+
+#### line_style
+
+Graphics command specifying the current line style settings.
+
 #### line_styles
 
 List of available line styles.
 
+#### marker
+
+Graphics command specifying the marker settings.
+
 #### marker_types
 
 List of available marker types.
+
+#### marker_color
+
+Graphics command specifying the marker color settings.
 
 #### opacities
 
@@ -104,6 +130,18 @@ Current ERDDAP server URL. A connection to a different server can be created by 
 #### servers
 
 List of [erddapy.server](https://ioos.github.io/erddapy/erddapy.html) server shortcuts.
+
+#### x_range
+
+Graphics command specifying the x-axis settings.
+
+#### y_range
+
+Graphics command specifying the y-axis settings.
+
+#### zoom
+
+Graphics command specifying the current zoom level.
 
 #### zoom_levels
 
