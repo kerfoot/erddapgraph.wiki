@@ -4,6 +4,8 @@ Examples for creating and downloading images via the [ERDDAP Make A Graph API](h
 
 # Contents
 + [Create a TabledapPlotter Instance](#instantiation)
++ [Setting and Viewing Graphics Commands](#graphics-commands)
++ [Setting and Viewing Constraints](#constraints)
 + [Time-Series Plots](#time-series)
 + [Profile Plots](#profiles)
 + [Download the Requested Image](#download-image)
@@ -46,6 +48,10 @@ Now that we have an instance of the class connected to an existing ERDDAP server
 
 The following abbreviated examples use this pattern to create and download an image from the ERDDAP server.  More detailed and commented versions of these examples are available in the [examples directory](https://github.com/kerfoot/erddapgraph/tree/main/examples).
  
+## Graphics Commands
+
+## Constraints
+
 ## Time Series
 
 ## Profiles
