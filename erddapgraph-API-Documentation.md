@@ -17,7 +17,7 @@ The following a list of instance properties.  Properties containing [graphics co
 
 #### background_color
 
-Graphics command specifying the current image background color.
+Graphics command specifying the current image background color. The background color is changed via the [set_background_color()](#set_background_color) method.
 
 #### color_bars
 
@@ -25,7 +25,7 @@ List of available color bars.
 
 #### color_bar
 
-Graphics command specifying the current color bar settings.
+Graphics command specifying the current color bar settings. The color bar graphics command is changed via the [set_color_bar()](#set_color_bar) method.
 
 #### colors
 
@@ -89,11 +89,11 @@ List of available legend position.
 
 #### legend
 
-Graphics command specifying the legend position setting.
+Graphics command specifying the legend position setting.  The legend bar graphics command is changed via the [set_legend()](#set_legend) method.
 
 #### line_style
 
-Graphics command specifying the current line style settings.
+Graphics command specifying the current line style settings. The line style graphics command is changed via the [set_line_style()](#set_line_style) method.
 
 #### line_styles
 
@@ -101,7 +101,7 @@ List of available line styles.
 
 #### marker
 
-Graphics command specifying the marker settings.
+Graphics command specifying the marker style and size. The marker graphics command is changed via the [set_marker_style()](#set_marker_style method).  The graphics command for the marker color is changed via the [set_marker_color()](#set_marker_color) method.
 
 #### marker_types
 
@@ -109,7 +109,7 @@ List of available marker types.
 
 #### marker_color
 
-Graphics command specifying the marker color settings.
+Graphics command specifying the marker color.  The marker color graphics command is changed via the [set_marker_color()](#set_marker_color) method.  The graphics command for the marker type and size is changed via the [set_marker_style()](#set_marker_style) method.
 
 #### opacities
 
@@ -137,15 +137,15 @@ List of [erddapy.server](https://ioos.github.io/erddapy/erddapy.html) server sho
 
 #### x_range
 
-Graphics command specifying the x-axis settings.
+Graphics command specifying the x-axis minimum value, maximum value, direction and scale.  This graphics command can be changed using the [set_x_range()](#set_x_range) method.
 
 #### y_range
 
-Graphics command specifying the y-axis settings.
+Graphics command specifying the y-axis minimum value, maximum value, direction and scale.  This graphics command can be changed using the [set_y_range()](#set_y_range) method.
 
 #### zoom
 
-Graphics command specifying the current zoom level.
+Graphics command specifying the current zoom level, where applicable.  Zoom levels are only used for map images.  The graphics command for zoom level can be changed using the [set_zoom_level()](#set_zoom_level) method.
 
 #### zoom_levels
 
@@ -185,7 +185,7 @@ List of available zoom levels.
 
 #### set_y_range(min_value=float, max_value=float, ascending=bool, scale=type)
 
-#### set_zoom(zoom_level)
+#### set_zoom_level(zoom_level)
 
 #### show()
  
