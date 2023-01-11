@@ -67,7 +67,7 @@ and individual graphics commands can be accessed via instance properties, i.e.:
     > plotter.color_bar
     'Rainbow2|C|Linear|||'
 
-and the graphics command can be changed via the corresponding method ([set_color_bar()](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#set_color_bar), i.e.:
+and the graphics command can be changed via the corresponding method ([set_color_bar()](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#set_color_bar)), i.e.:
 
     > plotter.set_color_bar('KT_thermal')
     > plotter.color_bar
