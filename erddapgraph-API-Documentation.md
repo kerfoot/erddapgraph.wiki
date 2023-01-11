@@ -93,7 +93,7 @@ Graphics command specifying the legend position setting.  The legend bar graphic
 
 #### line_style
 
-Graphics command specifying the current line style settings. The line style graphics command is changed via the [set_line_style()](#set_line_style) method.
+Graphics command specifying the current line style. The line style graphics command is changed via the [set_line_style()](#set_line_style) method.
 
 #### line_styles
 
@@ -126,6 +126,8 @@ Dictionary of current [ERDDAP Make A Graph graphics commands](https://gliders.io
 #### plotting_query
 
 #### scale_options
+
+List of available scale types.
 
 #### *server*
 
