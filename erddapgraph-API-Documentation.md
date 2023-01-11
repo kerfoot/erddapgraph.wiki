@@ -155,37 +155,37 @@ List of available zoom levels.
 
 ### Methods
 
-#### add_constraint(variable, operator, value)
+#### add_constraint()
 
-#### build_image_request(x, y[, c])
+#### build_image_request()
 
 #### clear_constraints()
 
-#### download_image(image_name, clobber=bool, show=bool)
+#### download_image()
 
-#### remove_constraint(variable_operation)
+#### remove_constraint()
 
 #### reset_plot_parameters()
 
-#### search_datasets(target_string)
+#### search_datasets()
 
-#### set_background_color(color)
+#### set_background_color()
 
-#### set_color_bar(color_bar_name)
+#### set_color_bar()
 
-#### set_legend(location)
+#### set_legend()
 
-#### set_line_style(line_style)
+#### set_line_style()
 
-#### set_marker_color(color)
+#### set_marker_color()
 
-#### set_marker_style(marker)
+#### set_marker_style()
 
-#### set_trim_pixels(pixels)
+#### set_trim_pixels()
 
-#### set_x_range(min_value=float, max_value=float, ascending=bool, scale=type)
+#### set_x_range()
 
-#### set_y_range(min_value=float, max_value=float, ascending=bool, scale=type)
+#### set_y_range()
 
 #### set_zoom_level(zoom_level)
 
