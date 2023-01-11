@@ -62,18 +62,18 @@ Graphics commands can be appended to a tabledap url in order to request an image
      '.xRange=': '||true|Linear',
      '.yRange=': '||false|Linear'}
 
-and individual graphics commands can be accessed via Instance properties, i.e.:
+and individual graphics commands can be accessed via instance properties, i.e.:
 
     > plotter.color_bar
     'Rainbow2|C|Linear|||'
 
-and the graphics command can be changed via the corresponding property (set_color_bar(https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#set_color_bar](), i.e.:
+and the graphics command can be changed via the corresponding method ([set_color_bar()](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#set_color_bar), i.e.:
 
     > plotter.set_color_bar('KT_thermal')
     > plotter.color_bar
     'KT_thermal|C|Linear|||'
 
-and the [plot_parameters]() property is updated with the updated color bar graphics command:
+and the [plot_parameters](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#plot_parameters) property is updated with the updated color bar graphics command:
    
     > plotter.plot_parameters
     {'.bgColor=': '0xFFFFFFFF',
