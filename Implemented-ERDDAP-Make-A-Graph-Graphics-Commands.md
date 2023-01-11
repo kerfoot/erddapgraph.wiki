@@ -1,5 +1,7 @@
 # Make A Graph Graphic Commands
 
+The following table lists the [available ERDDAP Make A Graph Commands]() and the [TabledapPlotter](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation) methods (if implemented).
+
 | Graphics Command | Arguments | Description | Tabledap | Griddap | Implemented |
 | ---------------- | --------- | ----------- | -------- | ------- | ----------- |
 | .bgColor | =0xXXXXXXXX |Image background color | X | X | [set_background_color()]() |
@@ -12,3 +14,6 @@
 | .marker | =markerType\|markerSize | Marker type and size | X | X | [set_marker_style()]() |
 | .size | =width\|height | Canvas size | X | X | | 
 | .trim | =pixels | Remove image bottom whitespace except _pixels_ | X | X | [set_trim_pixels()]() |
+| .vec | =value | Vector scale factor |  | X | |
+| .xRange | =min\|max\|ascending\|scale | x axis settings | X | X | [set_x_range()]() |
+| .yRange | =min\|max\|ascending\|scale | y axis settings | X | X | [set_x_range()]() |
