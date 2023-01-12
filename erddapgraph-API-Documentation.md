@@ -17,7 +17,7 @@ The following a list of instance properties.  Properties containing [graphics co
 
 #### background_color
 
-Graphics command specifying the current image background color. The background color is changed via the [set_background_color()](#set_background_color) method.
+Graphics command specifying the current image background color. The background color is specified as an 8 digit hexadecimal value in the form 0xAARRGGBB, where AA, RR, GG, and BB are the opacity, red, green and blue components, respectively. The background color is changed via the [set_background_color()](#set_background_color) method.
 
 #### color_bars
 
@@ -113,7 +113,7 @@ Graphics command specifying the marker color.  The marker color graphics command
 
 #### opacities
 
-List of hexadecimal values representing the opacity channel of the [background_color](). Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
+List of hexadecimal values representing the opacity channel of the [background_color](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#background_color). Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### operators
 
