@@ -1,6 +1,6 @@
 > [Wiki](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-Home) ▸ **Cookbook**
 
-Examples for creating and downloading images via the [ERDDAP Make A Graph API](https://dev-gliders.ioos.us/erddap/tabledap/documentation.html#GraphicsCommands) using [erddapgraph](https://github.com/kerfoot/erddapgraph)
+Examples for creating and downloading images via the [ERDDAP Make A Graph API](https://dev-gliders.ioos.us/erddap/tabledap/documentation.html#GraphicsCommands) using [erddapgraph](https://github.com/kerfoot/erddapgraph).  I also recommend reading the [official ERDDAP Restful API documentation](https://dev-gliders.ioos.us/erddap/tabledap/documentation.html#query) for a detailed discussion of creating requests.
 
 # Contents
 + [Create a TabledapPlotter Instance](#instantiation)
