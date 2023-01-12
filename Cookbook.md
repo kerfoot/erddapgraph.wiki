@@ -159,11 +159,12 @@ For example, to remove all temperature values for which the temperature is less 
     > plotter.constraints
       {'temperature>=': '18'}
 
-Or, to include only records measured within the last 72 hours of the last recorded record:
+Or, to include only records measured within the last 72 hours of the last measured record:
 
     > plotter.add_constraint('time', '>=', 'max(time)-72hrs')
     > plotter.constraints
-      {'temperature>=': '18', 'time>=': 'max(time)-72hrs'}
+      {'temperature>=': '18', 
+       'time>=': 'max(time)-72hrs'}
 
 ## Time Series
 
