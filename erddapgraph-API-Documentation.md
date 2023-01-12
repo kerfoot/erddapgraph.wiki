@@ -17,7 +17,7 @@ The following a list of instance properties.  Properties containing [graphics co
 
 #### background_color
 
-Graphics command specifying the current image background color. The background color is specified as an 8 digit hexadecimal value in the form 0xAARRGGBB, where AA, RR, GG, and BB are the opacity, red, green and blue components, respectively. The background color is changed via the [set_background_color()](#set_background_color) method.
+Graphics command specifying the current image background color. The background color is specified as an 8 digit hexadecimal value in the form 0xAARRGGBB, where AA, RR, GG, and BB are the opacity, red, green and blue components, respectively. For the opacity, 00 is transparent and FF is fully opaque. The background color is changed via the [set_background_color()](#set_background_color) method.
 
 #### color_bars
 
