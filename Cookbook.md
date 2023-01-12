@@ -151,6 +151,20 @@ The current set of [plot_parameters](https://github.com/kerfoot/erddapgraph/wiki
 
 ## Constraints
 
+The ERDDAP API provides the concept of constraints which determine which rows of the data table are included in the results.  Constraints can be added to image requests to filter the data set prior to plotting the resulting rows.  Constraints are formed by specifying the variable, [operator](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#operators) and value.  Constraint values can be either a number or relative expression.  Current constraints are found in the [constraints](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#constraints) property.
+
+For example, to remove all temperature values for which the temperature is less than 18 degrees Celsius:
+
+    > plotter.add_constraint('temperature', '>=', 18)
+    > plotter.constraints
+      {'temperature>=': '18'}
+
+Or, to include only records measured within the last 72 hours of the last recorded record:
+
+    > plotter.add_constraint('time', '>=', 'max(time)-72hrs')
+    > plotter.constraints
+      {'temperature>=': '18', 'time>=': 'max(time)-72hrs'}
+
 ## Time Series
 
 ## Profiles
