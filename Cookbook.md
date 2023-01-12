@@ -9,6 +9,7 @@ Examples for creating and downloading images via the [ERDDAP Make A Graph API](h
 + [Viewing and Setting Constraints](#constraints)
 + [Time-Series Plots](#time-series)
 + [Profile Plots](#profiles)
++ [Maps](#maps)
 + [Download the Requested Image](#download-image)
 + [Display the Downloaded Image](#show-image)
 
@@ -265,5 +266,7 @@ The data sets served on the [IOOS National Glider Data Assembly Center](https://
 Here's the image:
 
 ![Last 24 Hours of Temperature Profiles](https://github.com/kerfoot/erddapgraph/blob/main/img/temperature_profiles_last24hours.png)
+
+## Maps
 
 ## Show Image
