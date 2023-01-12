@@ -168,6 +168,102 @@ Or, to include only records measured within the last 72 hours of the last measur
 
 ## Time Series
 
+Here's how we would plot a temperature time series for datasetID=ru29-20221116T1326 on the [IOOS National Glider Data Assembly Center ERDDAP Server](https://gliders.ioos.us/erddap).  The [complete and commented example](https://github.com/kerfoot/erddapgraph/blob/main/examples/download_timeseries.py) is in the [examples](https://github.com/kerfoot/erddapgraph/blob/main/examples) directory.
+
+1. Connect to the Glider DAC server
+
+        > from erddapgraph.tabledap import TabledapPlotter
+        > erddap_url = 'https://gliders.ioos.us/erddap
+        > plotter = TabledapPlotter(erddap_url)
+
+2. Set the data set ID
+
+        > dataset_id = 'ru29-20221116T1326'
+        > plotter.dataset = dataset_id
+
+3. Set the plotting parameters
+
+        > plotter.set_color_bar('KT_thermal')
+    
+4. Build the image request by specifying the variables to plot
+
+        > image_url = plotter.build_image_request('time', 'depth', 'temperature')
+
+5. Set the image destination path
+
+        > plotter.image_path = '/Users/kerfoot/code/erddapgraph/img'
+
+6. Download the requested image
+
+        > plotter.download_image('temperature_section.png')
+
+Here's the image:
+
+![Full temperature cross section](https://github.com/kerfoot/erddapgraph/blob/main/img/temperature_section.png)
+
+Next, let's zoom in on the last 72 hours of temperature data:
+
+1. Set a constraint
+
+        > plotter.set_constraint('temperature', '>=', 'max(time)-72hours')
+
+2. Change the marker type to fill in the plot
+
+        > plotter.set_marker_style('Circle')
+
+3. Build the image request
+
+        > image_url = plotter.build_image_request('time', 'depth', 'temperature')
+
+4. Download the image
+
+        > plotter.download_image('temperature_section_last72hours.png')
+
+Here's the image:
+
+![Temperature Last 72 hours](https://github.com/kerfoot/erddapgraph/blob/main/img/temperature_section_last72hours.png)
+
 ## Profiles
+
+The data sets served on the [IOOS National Glider Data Assembly Center](https://ioos.github.io/ioosngdac/) are stored as [TrajectoryProfile](https://www.ncei.noaa.gov/data/oceans/ncei/formats/netcdf/v2.0/index.html#templatesexamples) feature types. This feature type allows us to view individual profiles of measured or calculated geophysical parameters.  The following abbreviated example ([full example here](https://github.com/kerfoot/erddapgraph/blob/main/examples/download_profiles.py)) shows how to plot the last 24 hours of profiles from a data set.
+
+1. Connect to the Glider DAC server
+
+        > from erddapgraph.tabledap import TabledapPlotter
+        > erddap_url = 'https://gliders.ioos.us/erddap
+        > plotter = TabledapPlotter(erddap_url)
+
+2. Set the data set ID
+
+        > dataset_id = 'ru29-20221116T1326'
+        > plotter.dataset = dataset_id
+
+3. Set the marker type
+
+        > plotter.set_marker_type('Circle')
+
+4. Set the time constraint
+
+        > plotter.add_constraint('time', '>=', 'max(time)-24hours')
+
+5. Set the y-axis to descending
+
+        > plotter.set_y_range(ascending=False)
+
+6. Set the plotting variables and build the image request.  For this request, we will color code the profiles by the _time_ variable, which is the timestamp of the midpoint of each profile.
+
+        > image_url = plotter.build_image_request('temperature', 'depth', 'time')
+
+7. Set image destination directory
+
+        > plotter.image_path = '/Users/kerfoot/code/erddapgraph/img'
+
+8. Download the image
+
+        > plotter.download_image('temperature_profiles_last24hours.png')
+
+Here's the image:
+
+![Last 24 Hours of Temperature Profiles](https://github.com/kerfoot/erddapgraph/blob/main/img/temperature_profiles_last24hours.png)
 
 ## Show Image
