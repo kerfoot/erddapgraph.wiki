@@ -21,7 +21,7 @@ Graphics command specifying the current image background color. The background c
 
 #### color_bars
 
-List of available color bars.
+List of available color bars. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### color_bar
 
@@ -29,7 +29,7 @@ Graphics command specifying the current color bar settings. The color bar graphi
 
 #### colors
 
-List of available colors for background color and marker color.
+List of available colors for background color and marker color. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### constraints
 
@@ -41,7 +41,7 @@ Formatted query based on the currently set constraints.
 
 #### continuous_options
 
-List of strings specifying whether the color bar is continuous or broken into discrete levels.
+List of strings specifying whether the color bar is continuous or broken into discrete levels. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### *dataset_id*
 
@@ -85,7 +85,7 @@ The most recently sent [image_url](#image_url)
 
 #### legend_options
 
-List of available legend position.
+List of available legend position. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### legend
 
@@ -97,7 +97,7 @@ Graphics command specifying the current line style. The line style graphics comm
 
 #### line_styles
 
-List of available line styles.
+List of available line styles. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### marker
 
@@ -105,7 +105,7 @@ Graphics command specifying the marker style and size. The marker graphics comma
 
 #### marker_types
 
-List of available marker types.
+List of available marker types. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### marker_color
 
@@ -113,11 +113,11 @@ Graphics command specifying the marker color.  The marker color graphics command
 
 #### opacities
 
-List of hexadecimal values representing the opacity channel of the [background_color]().
+List of hexadecimal values representing the opacity channel of the [background_color](). Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### operators
 
-List of available constraint operators.
+List of available constraint operators. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### plot_parameters
 
@@ -127,7 +127,7 @@ Dictionary of current [ERDDAP Make A Graph graphics commands](https://gliders.io
 
 #### scale_options
 
-List of available scale types.
+List of available scale types. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 #### *server*
 
@@ -151,7 +151,7 @@ Graphics command specifying the current zoom level, where applicable.  Zoom leve
 
 #### zoom_levels
 
-List of available zoom levels.
+List of available zoom levels. Loaded from the [class configuration file](https://github.com/kerfoot/erddapgraph/blob/main/config/tabledap-options.yml).
 
 ### Methods
 
