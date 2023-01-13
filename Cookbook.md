@@ -269,4 +269,43 @@ Here's the image:
 
 ## Maps
 
-## Show Image
+The same idea applies here as in the first 2 examples, but we're going to plot the profile position longitudes and latitudes and color code them by the profile time. The full example script is available [here](https://github.com/kerfoot/erddapgraph/blob/main/examples/download_map.py).
+
+1. Connect to the Glider DAC server
+
+        > from erddapgraph.tabledap import TabledapPlotter
+        > erddap_url = 'https://gliders.ioos.us/erddap
+        > plotter = TabledapPlotter(erddap_url)
+
+2. Set the data set ID
+
+        > dataset_id = 'ru29-20221116T1326'
+        > plotter.dataset = dataset_id
+
+3. Set the marker type
+
+        > plotter.set_marker_type('Circle')
+
+4. Set the color bar
+
+        > plotter.set_color_bar('Rainbow2')
+
+5. Set the y-axis to ascending for increasing latitudes
+
+        > plotter.set_y_range(ascending=True)
+
+6. Set the plotting variables and build the image request.  For this request, we will color code the profiles positions by the _time_ variable, which is the timestamp of the midpoint of each profile.
+
+        > image_url = plotter.build_image_request('longitude', 'latitude', 'time')
+
+7. Set image destination directory
+
+        > plotter.image_path = '/Users/kerfoot/code/erddapgraph/img'
+
+8. Download the image
+
+        > plotter.download_image('map.png')
+
+Here's the image:
+
+![Map](https://github.com/kerfoot/erddapgraph/blob/main/img/map.png)
