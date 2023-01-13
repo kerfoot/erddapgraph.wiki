@@ -155,39 +155,111 @@ List of available zoom levels. Loaded from the [class configuration file](https:
 
 ### Methods
 
+The following methods are used to configure the plotting parameters and constraints, build the image url and download the image to the local filesystem.
+
 #### add_constraint()
+
+> .add_constraint(variable, operator, value)
+
+[Set an optional constraint](https://github.com/kerfoot/erddapgraph/wiki/Cookbook#constraints) to filter the data prior to creating the image.  Available operators are found in the [operators](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-API-Documentation#operators) property.  
 
 #### build_image_request()
 
+> .build_image_request(x, y[, c])
+
+Specify the x, y and optionally c variables to create a valid ERDDAP image request.  If specified, the c variable is use to color code the x and y points.
+
 #### clear_constraints()
 
+> clear_constraints()
+
+Clear all current data filtering constraints.
+
 #### download_image()
+
+> download_image(image_name, clobber=False, show=False)
+
+Send the current image request url (built from [build_image_request()](#build_image_request) and write the image to [image_path()](#image_path) using the specified image name.  Existing images are preserved unless clobber is set to True).
 
 #### remove_constraint()
 
 #### reset_plot_parameters()
 
+Clear all modified [plot_parameters](#plot_parameters) and restore the defaults.
+
 #### search_datasets()
+
+> search_datasets(target_string)
+
+Search all data sets on the current [ERDDAP server](#e) for the target string, which is a string or regular expression specifying the string to search for in data set ids contained in [datasets](#datasets).
+
+Returns the list of matched data set ids.
 
 #### set_background_color()
 
+> set_background_color(color, opacity=hex_opacity))
+
+Set the image canvas background color and opacity.  Available colors are found in [colors](#colors).  This name is converted to it's hexadecimal value and appended to the opacity setting to form a value of the form: '0xXXRRGGBB', where __XX__ is the opacity and __RRGGBB__ is the color represented by the red, green and blue channels, respectively.
+
 #### set_color_bar()
+
+> set_color_bar(color_bar)
+
+Set the color bar name form a name in [color_bars](#color_bars).
 
 #### set_legend()
 
+> set_legend(position)
+
+Set the legend position or remove it from the image.  Available values are found in [legend_options](#legend_options).
+
 #### set_line_style()
+
+> set_line_style(style)
+
+Set the plot type to __style__.  Available styles are found in [line_styles](#line_styles).
 
 #### set_marker_color()
 
+> set_marker_color(color)
+
+Set the marker color.  Available values are found in [colors](#colors) and this value is converted to it's hexadecimal value representing the red, green and blue channels, respectively.
+
 #### set_marker_style()
+
+> set_marker_style(marker, size=5)
+
+Set the [marker type](#marker_types) and size.
 
 #### set_trim_pixels()
 
+> set_trim_pixels(num_pixels)
+
+Set the number of pixels to keep when removing whitespace from the bottom of the plot.
+
 #### set_x_range()
+
+> set_x_range(minimum, maximum, ascending=False, scale='Linear')
+
+Set the minimum and maximum values and, optionally, the direction and scale type of the image x-axis.
 
 #### set_y_range()
 
+> set_y_range(minimum, maximum, ascending=False, scale='Linear')
+
+Set the minimum and maximum values and, optionally, the direction and [scale type](#scale_options) of the image y-axis.
+
 #### set_zoom_level(zoom_level)
 
+> set_zoom_level(zoom_level)
+
+For map plots, set the zoom level for the created image.
+
+
 #### show()
+
+> show()
+
+Convenience method to display the most recently downloaded image.  This method requires that [image_app](#image_app) is set to the path of the underlying system image viewer, if available.
+
  
