@@ -1,4 +1,4 @@
-> [Wiki](https://github.com/kerfoot/erddapgraph/wiki/erddapgraph-Home) ▸ **API**
+> [Wiki](https://github.com/kerfoot/erddapgraph/wiki) ▸ **API**
 
 Detailed documentation on the erddapgraph API
 
