@@ -65,7 +65,7 @@ The current response image type.  Available image types are listed in the [image
 
 #### image_types
 
-List of currently available image types.
+List of currently available image types. [Supported image types](https://gliders.ioos.us/erddap/tabledap/documentation.html#imageFileTypes)
 
 #### *image_app*
 
